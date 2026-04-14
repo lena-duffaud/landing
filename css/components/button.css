@@ -1,0 +1,41 @@
+.btn-brown {
+  background-color: #75685C;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-brown:hover {
+  background-color: #302521;
+  color: white;
+  border-radius: 7px;
+}
+
+.list-horizontal {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-horizontal li {
+  display: inline;
+  padding: 10px;
+}
+
+.list-horizontal a {
+  font-size: 15px;
+}
+
+.btn-small {
+  background-color: #75685C;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.btn-small:hover {
+  background-color: #302521;
+  color: white;
+}
